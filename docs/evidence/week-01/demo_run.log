@@ -1,0 +1,40 @@
+﻿[Retrieval] device = cpu
+[Retrieval] torch = 2.15.0+cpu
+[Retrieval] images found: 4
+Loading vision model config from D:\chinese-clip-retrieval\cn_clip\clip\model_configs\ViT-B-16.json
+Loading text model config from D:\chinese-clip-retrieval\cn_clip\clip\model_configs\RoBERTa-wwm-ext-base-chinese.json
+Model info {'embed_dim': 512, 'image_resolution': 224, 'vision_layers': 12, 'vision_width': 768, 'vision_patch_size': 16, 'vocab_size': 21128, 'text_attention_probs_dropout_prob': 0.1, 'text_hidden_act': 'gelu', 'text_hidden_dropout_prob': 0.1, 'text_hidden_size': 768, 'text_initializer_range': 0.02, 'text_intermediate_size': 3072, 'text_max_position_embeddings': 512, 'text_num_attention_heads': 12, 'text_num_hidden_layers': 12, 'text_type_vocab_size': 2}
+[Retrieval] image features extracted
+[Retrieval] ranked results ready
+
+查询 1: 一只在草地上奔跑的狗
+   Top1: 0.4349  dog.jpg
+   Top2: 0.2977  cat.jpg
+   Top3: 0.2438  red_car.jpg
+   Top4: 0.2195  library.jpg
+
+查询 2: 红色的小汽车
+   Top1: 0.3677  red_car.jpg
+   Top2: 0.3197  cat.jpg
+   Top3: 0.3038  dog.jpg
+   Top4: 0.2771  library.jpg
+
+查询 3: 学生在图书馆看书
+   Top1: 0.3475  library.jpg
+   Top2: 0.2491  cat.jpg
+   Top3: 0.2311  red_car.jpg
+   Top4: 0.2064  dog.jpg
+
+查询 4: 一只猫
+   Top1: 0.4393  cat.jpg
+   Top2: 0.3318  dog.jpg
+   Top3: 0.3110  red_car.jpg
+   Top4: 0.2997  library.jpg
+
+=== 反向检索 image -> text ===
+   cat.jpg        -> 一只猫 (0.4393)
+   dog.jpg        -> 一只在草地上奔跑的狗 (0.4349)
+   library.jpg    -> 学生在图书馆看书 (0.3475)
+   red_car.jpg    -> 红色的小汽车 (0.3677)
+
+[Retrieval] contact sheet saved: D:\chinese-clip-retrieval\retrieval_result.png

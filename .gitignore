@@ -1,0 +1,40 @@
+# Python
+myvenv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data, checkpoints and experiment outputs (never commit)
+datapath/
+datasets/
+checkpoints/
+experiments/
+wandb/
+*.pt
+*.pth
+*.npy
+*.npz
+*.lmdb
+*.zip
+*.tar
+*.tar.gz
+
+# Local results (commit only small csv/json/png under results/)
+output.json
+output_tr.json
+*.log
+!docs/evidence/**/*.log
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+.ssh/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

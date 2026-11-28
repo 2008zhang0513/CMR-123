@@ -28,10 +28,9 @@
 
 ## 3. Blockers and risks
 
-- **No local NVIDIA GPU:** fine-tuning must run on AutoDL; a working proxy is needed
-  for GitHub pushes from this network.
+- **No local NVIDIA GPU:** fine-tuning must run on AutoDL.
 - **GitHub HTTPS:** fixed locally by setting `http.sslBackend=schannel`; Git can now
-  reach `origin`.
+  reach `origin` without a proxy.
 - **Full MUGE is large:** start with a 2k-pair subset before scaling up.
 - **Calendar:** Mini-check 1 is on Friday 4 December; the report draft must be ready
   by Wednesday.
@@ -43,7 +42,13 @@
 - [ ] Finish and submit the Mini-check 1 report; prepare the 3-minute talk.
 - [ ] Merge the first repository scaffold into `main`.
 
-## 5. Links
+## 5. Evidence
+
+- [Baseline contact sheet](../evidence/week-01/retrieval_result.png)
+- [Run log](../evidence/week-01/demo_run.log)
+- [Quick start / environment notes](../evidence/week-01/README_QUICKSTART.md)
+
+## 6. Links
 
 - Repository: https://github.com/2008zhang0513/CMR-123
 - Baseline code: local `D:\chinese-clip-retrieval` (to be moved into `project/`)

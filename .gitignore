@@ -24,6 +24,7 @@ wandb/
 output.json
 output_tr.json
 *.log
+!docs/evidence/**/*.log
 
 # Secrets and local config
 .env
